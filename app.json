@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Lotto Korea Analyzer",
+    "slug": "lotto-korea-analyzer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#0D47A1"
+    },
+    "assetBundlePatterns": ["**/*"]
+  }
+}
